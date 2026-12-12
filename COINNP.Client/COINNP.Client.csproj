@@ -66,7 +66,7 @@
 
 	  <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.15.0" />
 
-	  <PackageReference Include="System.Text.Json" Version="10.0.2" />
+	  <PackageReference Include="System.Text.Json" Version="10.0.16" />
 		<EmbeddedResource Update="ResourceFiles\Translations.resx">
 			<Generator>ResXFileCodeGenerator</Generator>
 			<LastGenOutput>Translations.Designer.cs</LastGenOutput>
